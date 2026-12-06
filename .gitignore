@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup Files
+*.bak
+
+# Large files (keep in releases)
+translations/all_translations.json
+
+# Release ZIP (will be created)
+*.zip

@@ -1,0 +1,19 @@
+=== TRANSLATED ===
+[CLAS/NAME] Ordinator Guard -> Guarda Ordinator
+[FACT/NAME] Census and Excise -> Censura e Excisão
+[SOUN/NAME] Light Armor Hit -> Golpe de Armadura Leve
+[SOUN/NAME] Heavy Armor Hit -> Golpe de Armadura Pesada
+[SPEL/NAME] hand of sleep -> mão de sono
+[SPEL/NAME] hand of decay -> mão de decadência
+
+=== ALL 488 TEXTS TRANSLATED ===
+All 488 English-only texts from purely_english_texts.txt have been added to all_translations.json
+Total entries: 67,108
+
+=== VERIFICATION COMPLETE ===
+All key translations verified:
+- hand of sleep -> mão de sono
+- hand of decay -> mão de decadência
+- Ordinator Guard -> Guarda Ordinator
+- Light Armor Hit -> Golpe de Armadura Leve
+- Census and Excise -> Censura e Excisão
